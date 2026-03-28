@@ -1,0 +1,73 @@
+# Podcast Migration Configuration
+# Add your Fireside.fm podcast RSS feed URLs here.
+# The script will auto-discover episode data from the feeds.
+#
+# To find your Fireside.fm RSS feed URL:
+#   It's typically: https://<your-show>.fireside.fm/rss
+#
+# archive_org_collection: Set to "opensource_audio" for general use,
+#   or your own collection if you have one.
+
+defaults:
+  archive_org_collection: opensource_audio
+  # Mediatype for archive.org items
+  archive_org_mediatype: audio
+  # License - Creative Commons Attribution-NonCommercial
+  archive_org_license: "https://creativecommons.org/licenses/by-nc/4.0/"
+
+podcasts:
+  - name: "Academy Rewind"
+    slug: "academy-rewind"
+    fireside_rss: "https://academyrewind.fireside.fm/rss"
+    website: "https://www.academyrewind.com/"
+    cover_image: "ar+cover+art+feb+2019.jpeg"
+    description: "A podcast from Thought Bubble Audio"
+
+  - name: "Batwoman TV Talk"
+    slug: "batwoman-tv-talk"
+    fireside_rss: "https://batwomantvtalk.fireside.fm/rss"
+    website: "http://www.batwomantvtalk.com/"
+    cover_image: "image-asset.jpeg"
+    description: "A podcast from Thought Bubble Audio"
+
+  - name: "Beer With Geeks"
+    slug: "beer-with-geeks"
+    fireside_rss: "https://beerwithgeeks.fireside.fm/rss"
+    website: "https://www.beerwithgeeks.com/"
+    cover_image: "beerwithgeeks_coverart2019-3.jpeg"
+    description: "A podcast from Thought Bubble Audio"
+
+  - name: "Everwood Podcast"
+    slug: "everwood-podcast"
+    fireside_rss: "https://everwoodpodcast.fireside.fm/rss"
+    website: "http://everwoodpinecast.com/"
+    cover_image: "13683538-1615996929703-8e1b42366f8a9.jpg"
+    description: "A podcast from Thought Bubble Audio"
+
+  - name: "Hate Watch With Us"
+    slug: "hate-watch-with-us"
+    fireside_rss: "https://hatewatchwithus.fireside.fm/rss"
+    website: "https://www.hatewatchwithus.com/"
+    cover_image: "img_0032.jpeg"
+    description: "A podcast from Thought Bubble Audio"
+
+  - name: "Read Up Podcast"
+    slug: "read-up-podcast"
+    fireside_rss: "https://readuppodcast.fireside.fm/rss"
+    website: "http://www.readuppodcast.com/"
+    cover_image: "cover_tba_2019-3.jpeg"
+    description: "A podcast from Thought Bubble Audio"
+
+  - name: "Smallville Anthology"
+    slug: "smallville-anthology"
+    fireside_rss: "https://smallvilleanthology.fireside.fm/rss"
+    website: "http://smallvilleanthology.com/"
+    cover_image: "Save+Me+-+Episode+1.jpg"
+    description: "A podcast from Thought Bubble Audio"
+
+  - name: "Superman TV Talk"
+    slug: "superman-tv-talk"
+    fireside_rss: "https://supermantvtalk.fireside.fm/rss"
+    website: "https://www.supermantvtalk.com/"
+    cover_image: "stvt+cover+art+feb+2019.jpeg"
+    description: "A podcast from Thought Bubble Audio"
